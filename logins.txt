@@ -1,0 +1,8 @@
+Sylvia = Student
+sylvia@elearning.com = 0123456789
+
+George = Teacher
+george@elearing.com = 0123456789
+
+Jamil = Admin
+jamil@elearing.com = 1234567890
